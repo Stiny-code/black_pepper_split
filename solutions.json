@@ -1,0 +1,174 @@
+{
+  "black_pepper_healthy": {
+    "solution_en": "The plant is completely healthy. No chemical or biological treatment is required. Continue normal agricultural practices.",
+    "prevention_en": [
+      "Maintain proper irrigation — avoid overwatering and underwatering.",
+      "Apply organic manures such as compost, farmyard manure (FYM), or vermicompost twice a year.",
+      "Perform regular pruning to increase air circulation and sunlight penetration.",
+      "Inspect vines weekly to identify early signs of pest or disease onset.",
+      "Maintain clean field conditions by removing weeds and fallen debris.",
+      "Apply micronutrients (Zn, Mg, Fe) to maintain strong immunity."
+    ],
+    "solution_ta": "தாவரம் முழுமையாக ஆரோக்கியமாக உள்ளது. எந்த ரசாயன அல்லது உயிரியல் சிகிச்சையும் தேவையில்லை. இயல்பான வேளாண்மை நடவடிக்கைகளைத் தொடரலாம்.",
+    "prevention_ta": [
+      "சரியான பாசன முறையை பின்பற்றவும் — அதிகப்படியான அல்லது குறைவான நீர் தவிர்க்கவும்.",
+      "ஆண்டுக்கு இருமுறை கம்போஸ்ட், பசுங்கழிவு (FYM), உரமண் போன்ற இயற்கை உரங்களை பயன்படுத்தவும்.",
+      "காற்றோட்டம் மற்றும் சூரிய ஒளி ஊடுருவ உதவும் வகையில் ஒழுங்காக வெட்டுதல் செய்யவும்.",
+      "வாரந்தோறும் நோய் அல்லது பூச்சி தாக்கம் உள்ளதா என தாவரங்களை கவனிக்கவும்.",
+      "களைகள் மற்றும் உதிர்ந்த இலைகளை அகற்றி வயலை சுத்தமாக வைத்திருக்கவும்.",
+      "சிறுகூறு உரங்கள் (Zn, Mg, Fe) பயன்படுத்தி தாவர நோய் எதிர்ப்பு ஆற்றலை மேம்படுத்தவும்."
+    ]
+  },
+
+  "black_pepper_leaf_blight": {
+    "solution_en": [
+      "Spray 1% Bordeaux mixture or Mancozeb (2 g/L) at 7–10 day intervals.",
+      "Apply systemic fungicides like Metalaxyl + Mancozeb (Ridomil Gold) for severe infection.",
+      "Remove and burn severely infected leaves to stop pathogen spread.",
+      "Improve plant immunity by applying potash-rich fertilizers.",
+      "Use Trichoderma-enriched compost around the root zone to suppress fungal growth."
+    ],
+    "prevention_en": [
+      "Ensure good air circulation by pruning dense foliage.",
+      "Avoid overhead irrigation, especially in the evening.",
+      "Improve soil drainage and prevent moisture accumulation.",
+      "Regulate shade to reduce humidity around the vines.",
+      "Apply mulch to reduce soil splash during rain.",
+      "Avoid water stagnation around the root zone."
+    ],
+    "solution_ta": [
+      "7–10 நாட்களுக்கு ஒருமுறை 1% போர்டோ கலவை அல்லது மாங்கோசிப் (2 g/L) தெளிக்கவும்.",
+      "கடுமையான தாக்கம் இருந்தால் மெட்டலாக்சில் + மாங்கோசிப் (ரிடோமில் கோல்ட்) போன்ற அமைப்புசார் பூஞ்சைநாசினிகள் பயன்படுத்தலாம்.",
+      "பாதிக்கப்பட்ட இலைகளை உடனடியாக அகற்றி எரிக்கவும்.",
+      "பொட்டாசியம் அதிகம் உள்ள உரங்களை பயன்படுத்தி தாவர எதிர்ப்பை மேம்படுத்தவும்.",
+      "வேர் பகுதியில் டிரைக்கோடெர்மா கலந்த உரத்தைப் பயன்படுத்தி பூஞ்சை வளர்ச்சியை கட்டுப்படுத்தவும்."
+    ],
+    "prevention_ta": [
+      "காற்றோட்டம் அதிகரிக்க அடர்த்தியான இலைகளை வெட்டவும்.",
+      "மாலை நேரத்தில் மேல் பாசனம் செய்ய வேண்டாம்.",
+      "மண்ணில் நீர் தேங்காமல் வடிகால் வசதியை மேம்படுத்தவும்.",
+      "நிழல் அளவை கட்டுப்படுத்தி ஈரப்பதத்தை குறைக்கவும்.",
+      "மழை காலத்தில் மண் சிதறாமல் இருக்க மூல்சிங் செய்யவும்."
+    ]
+  },
+
+  "black_pepper_yellow_mottle_virus": {
+    "solution": [
+      "Remove infected vines entirely and destroy them far from the field.",
+      "Control insect vectors (aphids, mealybugs, whiteflies) using Neem oil 3% or Imidacloprid (0.3 ml/L).",
+      "Use virus-free certified planting materials.",
+      "Apply seaweed extract or organic boosters to promote new healthy growth."
+    ],
+    "prevention": [
+      "Regular monitoring for vector pests is essential.",
+      "Maintain strict field hygiene and remove weeds that host vector insects.",
+      "Avoid planting highly susceptible varieties close together.",
+      "Apply sticky yellow traps to monitor aphid populations.",
+      "Ensure proper nutrient balance to avoid stress-induced infections."
+    ],
+    "solution_ta": [
+      "நோயுற்ற கொடிகளை முழுமையாக அகற்றி வயலிலிருந்து தூரத்தில் எரிக்கவும்.",
+      "ஆபிட், மீலிபக், வைட்ஃபிளை போன்ற வைரஸ் பரப்பிகளை கட்டுப்படுத்த 3% வேப்பெண்ணெய் அல்லது இமிடாகுளோப்ரிட் (0.3 ml/L) தெளிக்கவும்.",
+      "வைரஸ் இல்லாத சான்றளிக்கப்பட்ட நாற்றுகளை மட்டுமே பயன்படுத்தவும்.",
+      "கடல் பாசி சாறு அல்லது உயிரியல் வளர்ச்சிக் கலவைகளை பயன்படுத்தி ஆரோக்கியமான புதிய வளர்ச்சியைத் தூண்டவும்."
+    ],
+    "prevention_ta": [
+      "வைரஸ் பரப்பும் பூச்சிகளுக்கு அடிக்கடி கண்காணிப்பு அவசியம்.",
+      "களைகள் மற்றும் தேவையற்ற தாவரங்களை அகற்றி வயலை சுத்தமாக வைத்திருக்கவும்.",
+      "நோய்க்கு ஆளாகும் வகை தாவரங்களை நெருக்கமாக நடவு செய்ய வேண்டாம்.",
+      "ஆபிட் கண்காணிப்புக்கு மஞ்சள் சொப்பு பலகைகள் பயன்படுத்தவும்.",
+      "உரச்சத்தைக் குறைக்காமல் சமநிலை உரங்களை பயன்படுத்தவும்."
+    ]
+  },
+
+  "Footrot": {
+    "solution": [
+      "Apply 1% Bordeaux mixture near the root zone to suppress fungal infection.",
+      "Improve soil drainage immediately to prevent waterlogging.",
+      "Loosen topsoil to increase aeration around roots.",
+      "Use Trichoderma, Pseudomonas fluorescens, or other biofungicides.",
+      "Remove mulch around the base during monsoon to reduce moisture."
+    ],
+    "prevention": [
+      "Grow vines on raised beds or mounds to avoid water stagnation.",
+      "Avoid excess irrigation, especially in rainy months.",
+      "Use well-drained soil with adequate slope.",
+      "Apply organic manure enriched with Trichoderma twice yearly.",
+      "Maintain spacing between vines to improve airflow."
+    ],
+    "solution_ta": [
+      "வேர் பகுதியில் 1% போர்டோ கலவை தெளித்து பூஞ்சை தாக்கத்தைக் கட்டுப்படுத்தவும்.",
+      "நீர் தேங்காமல் வடிகால் அமைப்பை உடனடியாக சரிசெய்யவும்.",
+      "மண்ணை தளர்த்தி வேர் பகுதி காற்றோட்டத்தை அதிகரிக்கவும்.",
+      "டிரைக்கோடெர்மா அல்லது பாசுடோமோனாஸ் ஃபுளோரோசென்ஸ் போன்ற பயோ-பூஞ்சைநாசினிகள் பயன்படுத்தவும்.",
+      "மழைக்காலத்தில் தாவர அடிப்பகுதியில் மூல்சை அகற்றவும்."
+    ],
+    "prevention_ta": [
+      "உயரமான மேடைகளில் கொடிகளை வளர்த்து நீர் தேங்குதலைத் தடைக்கவும்.",
+      "அதிக பாசனம் தவிர்க்கவும் — குறிப்பாக மழைக்காலத்தில்.",
+      "வடிகால் வசதி உள்ள மண்ணைப் பயன்படுத்தவும்.",
+      "ஆண்டிற்கு இருமுறை டிரைக்கோடெர்மா கலந்த இயற்கை உரம் பயன்படுத்தவும்.",
+      "காற்றோட்டம் அதிகரிக்க தாவர இடைவெளியை பின்பற்றவும்."
+    ]
+  },
+
+  "Pollu_Disease": {
+    "solution": [
+      "Spray 1% Bordeaux mixture at the pre-monsoon stage.",
+      "Remove all pollu-affected berries and spikes to prevent spread.",
+      "Provide moderate shade to avoid excessive humidity.",
+      "Apply balanced NPK fertilizers to strengthen vine growth."
+    ],
+    "prevention": [
+      "Maintain proper pruning to reduce humidity within the canopy.",
+      "Avoid overcrowding of vines.",
+      "Ensure good drainage around the field.",
+      "Harvest at the correct maturity stage to avoid fungal infection.",
+      "Regulate irrigation to avoid moisture accumulation."
+    ],
+    "solution_ta": [
+      "மழைக்கு முன் 1% போர்டோ கலவை தெளிக்கவும்.",
+      "பொல்லு பாதித்த கதிர்கள் மற்றும் கனிகளை உடனடியாக அகற்றவும்.",
+      "அதிக ஈரப்பதத்தை தவிர்க்க மிதமான நிழல் ஏற்பாடு செய்யவும்.",
+      "வளர்ச்சியை மேம்படுத்த சமநிலை NPK உரம் பயன்படுத்தவும்."
+    ],
+    "prevention_ta": [
+      "கானப்பை கட்டுப்படுத்த வெட்டுதல் செய்யவும்.",
+      "கொடிகள் நெருக்கமாக வளராதபடி இடைவெளி பாதுகாக்கவும்.",
+      "வயலில் சரியான வடிகாலையை ஏற்படுத்தவும்.",
+      "சரியான பழுத்த நிலையில் அறுவடை செய்யவும்.",
+      "ஈரப்பதம் அதிகரிக்காதபடி பாசனம் கட்டுப்படுத்தவும்."
+    ]
+  },
+
+  "Slow-Decline": {
+    "solution": [
+      "Apply balanced fertilizers (NPK 10:10:10) and organic manures.",
+      "Dig around the root zone to increase aeration.",
+      "Treat soil for nematodes using neem cake (1–2 kg/vine).",
+      "Use bio-agents like Paecilomyces lilacinus or Trichoderma.",
+      "Provide irrigation during dry periods to reduce stress."
+    ],
+    "prevention": [
+      "Use disease-free planting material.",
+      "Rotate crops to avoid nematode buildup in soil.",
+      "Maintain soil fertility with compost and green manure.",
+      "Avoid planting in poorly drained, heavy clay soils.",
+      "Ensure vines get adequate shade and regular irrigation."
+    ],
+    "solution_ta": [
+      "சமநிலை NPK (10:10:10) மற்றும் இயற்கை உரங்களைப் பயன்படுத்தவும்.",
+      "வேர் பகுதியைச் சுற்றி மண்ணை தளர்த்தி காற்றோட்டத்தை ஏற்படுத்தவும்.",
+      "நெமட்டோட் தாக்கை குறைக்க வேப்பக்கொட்டை பொடி (1–2 kg/கொடி) பயன்படுத்தவும்.",
+      "Paecilomyces அல்லது Trichoderma போன்ற பயோ-ஏஜென்ட் பயன்படுத்தவும்.",
+      "வறட்சி காலங்களில் சரியான பாசனம் வழங்கவும்."
+    ],
+    "prevention_ta": [
+      "நோய் இல்லாத நாற்றுகளை மட்டுமே பயன்படுத்தவும்.",
+      "நெமட்டோட் அதிகரிப்பைத் தவிர்க்க பயிர் சுழற்சி செய்யவும்.",
+      "கம்போஸ்ட் மற்றும் பசுங்கழிவு பயன்படுத்தி மண் வளத்தை பராமரிக்கவும்.",
+      "குறைந்த வடிகால் உள்ள கனமான மண்ணில் நடவு செய்ய வேண்டாம்.",
+      "போதிய நிழல் மற்றும் சீரான பாசனம் வழங்கவும்."
+    ]
+  }
+}
